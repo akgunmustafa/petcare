@@ -1,7 +1,7 @@
 "use client";
 import React, { useState, useEffect } from "react";
 
-const API_URL = "http://localhost:8000/api";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api";
 
 export default function PetCareHCIDashboard() {
   const [activeTab, setActiveTab] = useState<"vet" | "taxi" | "boarding" | "community" | "profile">("boarding");

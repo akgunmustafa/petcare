@@ -1,3 +1,5 @@
+import os
+from pathlib import Path
 from fastapi import FastAPI, Depends, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from sqlmodel import SQLModel, Session, create_engine, select
@@ -7,7 +9,11 @@ from models import (
     BoardingListing, BoardingBooking, CommunityItem
 )
 
-sqlite_url = "sqlite:///./petcare.db"
+sqlite_url = os.getenv("DATABASE_URL", "sqlite:///./petcare.db")
+if sqlite_url.startswith("sqlite:///"):
+    db_path = Path(sqlite_url.removeprefix("sqlite:///"))
+    if db_path.parent:
+        db_path.parent.mkdir(parents=True, exist_ok=True)
 engine = create_engine(sqlite_url, connect_args={"check_same_thread": False})
 
 def get_session():
