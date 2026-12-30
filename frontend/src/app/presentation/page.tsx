@@ -4,6 +4,9 @@ import React, { useState, useEffect, useCallback, useRef } from "react";
 import Link from "next/link";
 
 const TOTAL_SLIDES = 5;
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const REPORT_PDF_FILENAME = "01_Project_Report_220444902_MustafaAkgun.pdf";
+const REPORT_PDF_HREF = `${BASE_PATH}/${REPORT_PDF_FILENAME}`;
 
 const SLIDE_TITLES = [
   "Overview",
@@ -139,6 +142,14 @@ export default function PetCarePresentation() {
         </div>
 
         <div className="flex items-center gap-2 sm:gap-3">
+          <a
+            href={REPORT_PDF_HREF}
+            download={REPORT_PDF_FILENAME}
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-200 border border-emerald-400/35 transition"
+          >
+            <span>⬇</span>
+            <span>Download Report (PDF)</span>
+          </a>
           <Link
             href="/"
             className="text-xs sm:text-sm font-medium px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 transition"
@@ -539,12 +550,21 @@ export default function PetCarePresentation() {
                 <p className="text-sm text-slate-400">
                   Thank you! Ready for live walkthrough &amp; questions.
                 </p>
-                <Link
-                  href="/"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-indigo-500 to-emerald-500 hover:from-indigo-400 hover:to-emerald-400 text-white shadow-lg shadow-indigo-500/25 transition"
-                >
-                  Launch PetCare Live Demo <span>→</span>
-                </Link>
+                <div className="flex flex-wrap items-center gap-3">
+                  <a
+                    href={REPORT_PDF_HREF}
+                    download={REPORT_PDF_FILENAME}
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm bg-white/10 hover:bg-white/20 text-white border border-white/20 transition"
+                  >
+                    <span>⬇</span> Download Report PDF
+                  </a>
+                  <Link
+                    href="/"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-indigo-500 to-emerald-500 hover:from-indigo-400 hover:to-emerald-400 text-white shadow-lg shadow-indigo-500/25 transition"
+                  >
+                    Launch PetCare Live Demo <span>→</span>
+                  </Link>
+                </div>
               </div>
             </div>
           )}
