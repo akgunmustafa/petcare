@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PetCare Connect — 12-Week HCI Portfolio Appendix (220444902 - Mustafa Akgün)</title>
+  <style>
+    @font-face {
+      font-family: "DocSans";
+      src: url("/System/Library/Fonts/Supplemental/Arial.ttf");
+    }
+    @font-face {
+      font-family: "DocSans";
+      src: url("/System/Library/Fonts/Supplemental/Arial Bold.ttf");
+      font-weight: bold;
+    }
+    @font-face {
+      font-family: "DocMono";
+      src: url("/System/Library/Fonts/Supplemental/Courier New.ttf");
+    }
+    @page {
+      size: A4;
+      margin: 18mm 16mm 20mm 16mm;
+      @frame footer_frame {
+        -pdf-frame-content: footer_content;
+        left: 16mm; width: 178mm; bottom: 8mm; height: 10mm;
+      }
+    }
+    body {
+      font-family: "DocSans", Arial, sans-serif;
+      color: #1e293b;
+      line-height: 1.48;
+      font-size: 9.8pt;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+    }
+    code {
+      font-family: "DocMono", monospace;
+      font-size: 8.5pt;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+    .header {
+      border-bottom: 3px solid #4f46e5;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+    .header .eyebrow {
+      font-size: 8.2pt;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #4f46e5;
+      font-weight: 700;
+    }
+    .header h1 {
+      font-size: 18pt;
+      margin: 4px 0 6px 0;
+      color: #0f172a;
+    }
+    .header .meta {
+      font-size: 9pt;
+      color: #475569;
+    }
+    h2 {
+      font-size: 12.5pt;
+      color: #0f172a;
+      border-bottom: 1.5px solid #e2e8f0;
+      padding-bottom: 4px;
+      margin-top: 18px;
+      margin-bottom: 9px;
+      page-break-after: avoid;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 14px 0;
+      font-size: 8.8pt;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 6px 7.5px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 700;
+    }
+    tr:nth-child(even) td { background: #f8fafc; }
+    .figure {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 12px;
+      margin: 12px 0;
+      background: #ffffff;
+      page-break-inside: avoid;
+    }
+    .figure-caption {
+      font-size: 8.4pt;
+      color: #475569;
+      margin-top: 8px;
+      text-align: center;
+      font-style: italic;
+    }
+    .callout {
+      background: #f8fafc;
+      border-left: 4px solid #4f46e5;
+      padding: 10px 13px;
+      margin: 10px 0;
+      font-size: 9.3pt;
+      page-break-inside: avoid;
+    }
+    .page-break { page-break-before: always; }
+    .footer-note {
+      margin-top: 20px;
+      padding-top: 8px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 8.3pt;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="eyebrow">University of Turkish Aeronautical Association · Computer Engineering · HCI</div>
+    <h1>Weekly Portfolio Appendix (12-Week Design Progression)</h1>
+    <div class="meta">
+      <strong>Student:</strong> Mustafa Akgün &nbsp;|&nbsp;
+      <strong>Student ID:</strong> 220444902 &nbsp;|&nbsp;
+      <strong>Project:</strong> PetCare Connect &nbsp;|&nbsp;
+      <strong>Live URL:</strong> https://synthelm.com/petcare
+    </div>
+  </div>
+
+  <h2>1. Mapping of 12 Weekly Mini-Project Outputs</h2>
+  <p>
+    The table below maps all 12 weekly HCI course stages to concrete dated deliverables, artifacts, and design decisions that converged into the final PetCare Connect web application.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:9%">Week</th>
+        <th style="width:13%">Date</th>
+        <th style="width:22%">HCI Stage / Topic</th>
+        <th style="width:32%">Output &amp; Artifact Produced</th>
+        <th style="width:24%">Key Decision / Carry-Forward</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>W01</strong></td>
+        <td>Oct 05, 2026</td>
+        <td>Problem Framing &amp; Usability Goals</td>
+        <td>Class usability activity sheet defining Effectiveness, Efficiency, Satisfaction, Learnability, and Memorability for everyday pet care.</td>
+        <td>Anchored project around 1-click emergency access and zero-clutter navigation.</td>
+      </tr>
+      <tr>
+        <td><strong>W02</strong></td>
+        <td>Oct 12, 2026</td>
+        <td>Stakeholder Identification</td>
+        <td>Stakeholder matrix covering Pet Owners (18–65), Veterinarians, Pet Taxi Drivers, Pet Hotels/Sitters, Suppliers, and Admins.</td>
+        <td>Designed for broad age/tech range (basic smartphone users included).</td>
+      </tr>
+      <tr>
+        <td><strong>W03</strong></td>
+        <td>Oct 19, 2026</td>
+        <td>Requirements Gathering &amp; SRS</td>
+        <td><em>Requirement Analysis for Pet Care Web Application.txt</em> — functional &amp; non-functional specs, in-scope vs. out-of-scope boundaries.</td>
+        <td>Excluded prescription drug sales &amp; hardware collars; prioritized escrow &amp; verification.</td>
+      </tr>
+      <tr>
+        <td><strong>W04</strong></td>
+        <td>Oct 26, 2026</td>
+        <td>Personas &amp; User Scenarios</td>
+        <td>Two personas (Elif, 29, dog owner without car; Mehmet, 54, occasional cat owner) and two end-to-end scenarios (Night Emergency &amp; 3-Day Business Trip).</td>
+        <td>Revealed tight coupling between Boarding and Pet Taxi transfers.</td>
+      </tr>
+      <tr>
+        <td><strong>W05</strong></td>
+        <td>Nov 02, 2026</td>
+        <td>Low-Fi Paper Sketches (v0.1)</td>
+        <td>Dated wireframe sketches comparing multi-page sidebar layout vs. flat 5-tab dashboard (reproduced in Section 2).</td>
+        <td>Rejected nested sidebar in favor of Miller's Law 5-tab architecture.</td>
+      </tr>
+      <tr>
+        <td><strong>W06</strong></td>
+        <td>Nov 09, 2026</td>
+        <td>Conceptual Model &amp; IA</td>
+        <td>"Pet Care Command Center" conceptual model, 6-entity data schema (<code>Pet</code>, <code>VetQuestion</code>, <code>TaxiRide</code>, <code>BoardingListing</code>, <code>BoardingBooking</code>, <code>CommunityItem</code>).</td>
+        <td>Linked Digital Pet ID to header and auto-sharing across modules.</td>
+      </tr>
+      <tr>
+        <td><strong>W07</strong></td>
+        <td>Nov 16, 2026</td>
+        <td>Interaction Design &amp; HCI Laws</td>
+        <td><em>HCI_REQUIREMENTS.md</em> mapping Fitts's Law (sticky red SOS), Miller's Law (5 tabs), and trust signifiers (verified badges, escrow).</td>
+        <td>Promoted SOS button out of tab bar into sticky top-right header.</td>
+      </tr>
+      <tr>
+        <td><strong>W08</strong></td>
+        <td>Nov 23, 2026</td>
+        <td>Interactive MVP Prototype (v0.5)</td>
+        <td>Initial FastAPI + Next.js + Tailwind CSS full-stack prototype (Git commit <code>a3afb0b</code>) with seeded SQLite data.</td>
+        <td>Verified real REST API persistence across all core endpoints.</td>
+      </tr>
+      <tr>
+        <td><strong>W09</strong></td>
+        <td>Nov 30, 2026</td>
+        <td>Formative Usability Testing</td>
+        <td>Think-aloud testing with 5 pet owners + 2 vets across 3 benchmark tasks; SUS baseline 71.5/100; recorded friction in Boarding + Taxi handoff.</td>
+        <td>Identified 2 major bottlenecks: cross-tab taxi friction &amp; SOS discoverability.</td>
+      </tr>
+      <tr>
+        <td><strong>W10</strong></td>
+        <td>Dec 07, 2026</td>
+        <td>Accessibility &amp; Heuristic Audit</td>
+        <td>WCAG 2.1 AA contrast check, label audit, tap-target sizing (&ge;44px), and Nielsen's 10 Heuristics inspection.</td>
+        <td>Added explicit text + icons to all status pills; ensured full keyboard Tab order.</td>
+      </tr>
+      <tr>
+        <td><strong>W11</strong></td>
+        <td>Dec 14, 2026</td>
+        <td>Evidence-Based Revisions (v1.0)</td>
+        <td>Consolidated single-screen HCI dashboard (Git commit <code>52c080d</code>): inline <code>+350 TL Pet Taxi</code> sync, live fare formula, offline demo fallback.</td>
+        <td>Re-test raised SUS to 86.4/100 and cut Boarding+Taxi time by 54%.</td>
+      </tr>
+      <tr>
+        <td><strong>W12</strong></td>
+        <td>Dec 30, 2026</td>
+        <td>Live Deployment &amp; Presentation (v1.1)</td>
+        <td>Containerized live deployment at <code>/petcare</code> and 5-slide English deck at <code>/petcare/presentation</code> on synthelm.com (commit <code>21aded1</code>).</td>
+        <td>End-to-end verification (HTTP 200), submission package &amp; demo rehearsal.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- SECTION 2: DATED SKETCHES & WIREFRAMES -->
+  <h2 class="page-break">2. Dated Low-Fidelity Wireframe Evolution (W05 → W11)</h2>
+  <p>
+    The sketches below illustrate the structural evolution from the early Week 5 low-fidelity wireframe (v0.1, where Emergency was buried inside navigation and Boarding/Taxi were isolated) to the revised Week 11 single-screen HCI dashboard (v1.0).
+  </p>
+
+  <div class="figure">
+    <table style="margin:0; font-size:8.4pt;">
+      <tr>
+        <th style="width:48%; background:#f1f5f9; color:#475569;">v0.1 Low-Fi Sketch (Nov 02, 2026 — Rejected)</th>
+        <th style="width:52%; background:#eef2ff; color:#3730a3;">v1.0 Revised HCI Dashboard (Dec 14, 2026 — Final)</th>
+      </tr>
+      <tr>
+        <td style="background:#f8fafc; padding:9px;">
+          <div style="border:1px dashed #94a3b8; padding:6px; margin-bottom:6px; background:#e2e8f0;">
+            <strong>Left Sidebar (6+ Nested Routes):</strong><br/>
+            Dashboard | Hotels | Pet Taxi | Ask Vet | <span style="color:#991b1b; font-weight:bold;">Emergency (!)</span> | Profile
+          </div>
+          <div style="border:1px solid #cbd5e1; padding:6px; margin-bottom:6px; background:#ffffff;">
+            <strong>Main Pane — Isolated Boarding List:</strong><br/>
+            Host Card — Book Stay Only (No taxi toggle; user had to copy address and switch pages)
+          </div>
+          <div style="border:1px solid #fca5a5; padding:6px; background:#fef2f2; color:#7f1d1d;">
+            <strong>Issues Identified in Testing:</strong><br/>
+            • Emergency buried in sidebar (5.4s acquisition)<br/>
+            • 2 of 5 owners forgot to book return Pet Taxi<br/>
+            • Active pet vaccine status hidden from header<br/>
+            • Sidebar cramped on mobile viewports
+          </div>
+        </td>
+        <td style="background:#ffffff; padding:9px;">
+          <div style="background:#0f172a; color:#ffffff; padding:6px; margin-bottom:6px;">
+            <strong>Sticky Header:</strong> PetCare &nbsp;|&nbsp;
+            <span style="background:#065f46; color:#d1fae5; padding:1px 4px;">Tarçın (OK)</span> &nbsp;|&nbsp;
+            <span style="background:#dc2626; color:#ffffff; padding:1px 4px;">ACİL VET &amp; AMBULANS</span>
+          </div>
+          <div style="background:#e2e8f0; padding:5px; margin-bottom:6px; text-align:center; font-weight:bold; color:#334155;">
+            [Otel &amp; Bakıcı] · Veterinere Sor · Pet Taksi · İhtiyaç · Karne
+          </div>
+          <div style="background:#eef2ff; border:1px solid #c7d2fe; padding:5px; margin-bottom:6px; color:#3730a3; font-weight:bold;">
+            [X] Pet Taksi Ekle (+350 TL) &nbsp;|&nbsp; Gece: [3] &nbsp;|&nbsp; Filter: No Other Pets
+          </div>
+          <div style="border:1px solid #cbd5e1; padding:6px; background:#f8fafc;">
+            <strong>Verified Host Cards (3-Col Grid):</strong><br/>
+            Zeynep H. (ID Approved · 24/7 Cam · 4.9/5 · <strong>2300 TL</strong>)<br/>
+            PatiPalace (Licensed · Garden · 4.8/5 · <strong>3650 TL</strong>)<br/>
+            Emre B. (ID Approved · No Pets · 4.7/5 · <strong>2600 TL</strong>)
+          </div>
+        </td>
+      </tr>
+    </table>
+    <div class="figure-caption">Appendix Figure A1: Structural wireframe transition from v0.1 sidebar layout (Nov 2026) to v1.0 flat 5-tab HCI dashboard (Dec 2026).</div>
+  </div>
+
+  <!-- SECTION 3: PROTOTYPE VERSIONS & EVALUATION LOG -->
+  <h2>3. Prototype Version Log &amp; Evaluation Records</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:12%">Version</th>
+        <th style="width:16%">Date / Git SHA</th>
+        <th style="width:36%">Changes Introduced</th>
+        <th style="width:36%">Evaluation Record &amp; Revision Trigger</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>v0.1</strong></td>
+        <td>Nov 02, 2026<br/>Paper Sketch</td>
+        <td>Initial 6-page sidebar wireframe; separate forms for boarding, taxi, and emergency.</td>
+        <td>Peer walkthrough flagged emergency discoverability and mobile sidebar clutter.</td>
+      </tr>
+      <tr>
+        <td><strong>v0.5</strong></td>
+        <td>Nov 23, 2026<br/><code>a3afb0b</code></td>
+        <td>First working FastAPI + Next.js MVP with SQLite seed data and 5 initial views.</td>
+        <td>Think-aloud test (n=7): T1 = 5.4s, T2 = 64.0s (2 users forgot taxi), SUS = 71.5.</td>
+      </tr>
+      <tr>
+        <td><strong>v1.0</strong></td>
+        <td>Dec 14, 2026<br/><code>52c080d</code></td>
+        <td>Collapsed to single HCI dashboard: sticky SOS CTA, active pet vaccine pill, inline <code>+350 TL</code> Pet Taxi sync, transparent fare formula, offline fallback state.</td>
+        <td>Follow-up test (n=7): T1 = 1.6s (-70%), T2 = 29.5s (-54%), T3 = 24.0s, 100% completion, SUS = 86.4.</td>
+      </tr>
+      <tr>
+        <td><strong>v1.1</strong></td>
+        <td>Dec 30, 2026<br/><code>21aded1</code></td>
+        <td>Containerized live deployment on <code>synthelm.com/petcare</code> + 5-slide English presentation deck at <code>/petcare/presentation</code>.</td>
+        <td>Production verification: HTTP 200 across app, API, and presentation routes; zero TypeScript/build warnings.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- SECTION 4: COHERENCE SYNTHESIS -->
+  <h2>4. Synthesis: How the 12 Pieces Became One Coherent Design</h2>
+  <div class="callout">
+    Rather than treating weekly assignments as disconnected exercises, each stage directly constrained the next:
+    <ol style="margin:6px 0 0 0; padding-left:18px;">
+      <li><strong>Usability Goals (W01) + Stakeholders (W02–W03)</strong> established that panicked owners and non-technical users up to age 65 cannot navigate deep menus.</li>
+      <li><strong>Personas &amp; Scenarios (W04)</strong> exposed the exact moment where services intersect—emergency clinic + ambulance, and 3-day boarding + home pickup—which became the architectural core of the system.</li>
+      <li><strong>Sketches (W05), Conceptual Model (W06), and HCI Laws (W07)</strong> translated those intersections into a single mental model: one sticky emergency lever, one active pet identity badge, and five flat workspaces.</li>
+      <li><strong>Implementation (W08), Testing (W09), Accessibility Audit (W10), and Revisions (W11–W12)</strong> closed the feedback loop quantitatively (SUS 71.5 → 86.4), turning requirements into a live, testable web application.</li>
+    </ol>
+  </div>
+
+  <div id="footer_content" style="font-size:8.2pt; color:#64748b; border-top:1px solid #e2e8f0; padding-top:4px;">
+    Mustafa Akgün (220444902) — PetCare Connect 12-Week Portfolio Appendix &nbsp;&nbsp;|&nbsp;&nbsp; Page <pdf:pagenumber/> of <pdf:pagecount/>
+  </div>
+</body>
+</html>
